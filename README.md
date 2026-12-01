@@ -1,6 +1,6 @@
 ## Oi! Eu sou o Enoque 🤙
 
-Sou Enoque Teixeira, sou desenvolvedor de sistemas na Quality Internet.<br/>
+Sou Bacharel em Sistemas de Informação e pós-graduando em Segurança da Informação, com mais de 4 anos de experiência em desenvolvimento de sistemas corporativos, atuando principalmente com Java + Spring Boot.<br/>
 
 📌 🇧🇷 Nascido em Vitória da Conquista - BA, Brasil.<br/>
 
